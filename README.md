@@ -134,6 +134,11 @@ The second request returns `400` with a problem response that doesn't echo the i
 mvn verify
 ```
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report issues and security problems,
+build the project and open a pull request.
+
 ## License
 
 Apache License 2.0

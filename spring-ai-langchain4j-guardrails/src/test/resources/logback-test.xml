@@ -1,0 +1,16 @@
+<configuration>
+	<appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+		<encoder>
+			<pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+		</encoder>
+	</appender>
+
+	<!-- The released guardrail logs the matched input at WARN; keep test output readable. -->
+	<logger name="dev.langchain4j.guardrails.PatternBasedPromptInjectionGuardrail" level="OFF"/>
+	<!-- Spring AI logs every stream error here, including expected rejections. -->
+	<logger name="org.springframework.ai.chat.model.MessageAggregator" level="OFF"/>
+
+	<root level="WARN">
+		<appender-ref ref="CONSOLE"/>
+	</root>
+</configuration>
